@@ -1,0 +1,40 @@
+23:46:57 budget pace: 12 calls/min, 51 min to reset, slots allowed 16
+23:47:08 writer receipts: recovery delayed
+23:47:12 budget (GITHUB_TOKEN, limit 5000): core 4833, graphql 5000, queue 0, busy 0/16
+23:47:12 budget pace: 26 calls/min, 50 min to reset, slots allowed 16
+23:47:27 budget (GITHUB_TOKEN, limit 5000): core 4771, graphql 5000, queue 0, busy 0/16
+23:47:27 budget pace: 100 calls/min, 50 min to reset, slots allowed 13
+23:47:42 budget (GITHUB_TOKEN, limit 5000): core 4705, graphql 5000, queue 0, busy 0/16
+23:47:42 budget pace: 154 calls/min, 50 min to reset, slots allowed 8
+23:47:57 budget (GITHUB_TOKEN, limit 5000): core 4642, graphql 5000, queue 0, busy 0/16
+23:47:57 budget pace: 186 calls/min, 50 min to reset, slots allowed 7
+23:48:13 budget (GITHUB_TOKEN, limit 5000): core 4576, graphql 5000, queue 0, busy 0/16
+23:48:13 budget pace: 206 calls/min, 49 min to reset, slots allowed 6
+23:48:13 pending: previous rejection reasons unavailable
+23:48:27 budget (GITHUB_TOKEN, limit 5000): core 4512, graphql 5000, queue 0, busy 0/16
+23:48:27 budget pace: 228 calls/min, 49 min to reset, slots allowed 5
+23:48:42 budget (GITHUB_TOKEN, limit 5000): core 4466, graphql 5000, queue 0, busy 0/16
+23:48:42 budget pace: 213 calls/min, 49 min to reset, slots allowed 6
+23:48:48 base gc: 582 MB, 61664 MB free
+23:48:57 budget (GITHUB_TOKEN, limit 5000): core 4465, graphql 5000, queue 0, busy 0/16
+23:48:57 budget pace: 143 calls/min, 49 min to reset, slots allowed 9
+23:49:12 budget (GITHUB_TOKEN, limit 5000): core 4464, graphql 5000, queue 0, busy 0/16
+23:49:12 budget pace: 96 calls/min, 48 min to reset, slots allowed 13
+23:49:28 budget (GITHUB_TOKEN, limit 5000): core 4462, graphql 5000, queue 0, busy 0/16
+23:49:28 budget pace: 66 calls/min, 48 min to reset, slots allowed 16
+23:49:42 budget (GITHUB_TOKEN, limit 5000): core 4460, graphql 5000, queue 0, busy 0/16
+23:49:42 budget pace: 46 calls/min, 48 min to reset, slots allowed 16
+23:49:57 budget (GITHUB_TOKEN, limit 5000): core 4459, graphql 5000, queue 0, busy 0/16
+23:49:57 budget pace: 32 calls/min, 48 min to reset, slots allowed 16
+23:50:12 budget (GITHUB_TOKEN, limit 5000): core 4456, graphql 5000, queue 0, busy 0/16
+23:50:12 budget pace: 25 calls/min, 47 min to reset, slots allowed 16
+23:50:27 budget (GITHUB_TOKEN, limit 5000): core 4455, graphql 5000, queue 0, busy 0/16
+23:50:27 budget pace: 18 calls/min, 47 min to reset, slots allowed 16
+23:50:43 budget (GITHUB_TOKEN, limit 5000): core 4453, graphql 5000, queue 0, busy 0/16
+23:50:43 budget pace: 14 calls/min, 47 min to reset, slots allowed 16
+23:50:57 budget (GITHUB_TOKEN, limit 5000): core 4452, graphql 5000, queue 0, busy 0/16
+23:50:57 budget pace: 10 calls/min, 47 min to reset, slots allowed 16
+23:51:13 budget (GITHUB_TOKEN, limit 5000): core 4451, graphql 5000, queue 0, busy 0/16
+23:51:13 budget pace: 7 calls/min, 46 min to reset, slots allowed 16
+23:51:15 pending: previous rejection reasons unavailable
+23:51:17 writer receipts: recovery delayed
